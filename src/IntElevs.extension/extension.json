@@ -1,0 +1,14 @@
+{
+  "type": "extension",
+  "rocket_mode_compatible": false,
+  "name": "IntElevs",
+  "description": "Int Elevs (Collab Studio): four interior elevations per room, oriented to the room, placed on a sheet with a room title.",
+  "author": "Rohit Jain | Collab Studio LLP",
+  "author_profile": "https://github.com/itsrohitjain",
+  "url": "https://github.com/itsrohitjain/RevitIntElevs",
+  "website": "https://github.com/itsrohitjain",
+  "version": "0.6.0",
+  "min_revit_version": "2024",
+  "license": "MIT",
+  "dependencies": []
+}

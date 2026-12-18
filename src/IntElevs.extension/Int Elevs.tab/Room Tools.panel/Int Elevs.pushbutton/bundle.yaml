@@ -1,0 +1,12 @@
+title: "Int\nElevs"
+tooltip: >-
+  Int Elevs - interior elevations for rooms. Pick rooms (or use the selected
+  ones), choose Interior elevation or Section, then click the top-left point on
+  a sheet. Creates four views per room, square to the room's own walls, named
+  "<Room name> - North/East/South/West", placed side by side on the sheet.
+  Diagnostic log: Desktop\RoomElevations_Diagnostic.txt
+author: "Rohit Jain | Collab Studio LLP"
+min_revit_version: "2024"
+context: doc-project
+engine:
+  clean: true
